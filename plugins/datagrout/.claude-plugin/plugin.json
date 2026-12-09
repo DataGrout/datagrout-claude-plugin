@@ -1,7 +1,7 @@
 {
   "name": "datagrout",
   "displayName": "DataGrout",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Give Claude every tool you connect in DataGrout: discover, plan and run integrations through one OAuth-secured MCP endpoint.",
   "author": {
     "name": "DataGrout",

@@ -6,7 +6,7 @@
     "url": "https://datagrout.ai"
   },
   "description": "DataGrout's plugins for Claude",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "plugins": [
     {
       "name": "datagrout",

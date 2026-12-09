@@ -24,7 +24,7 @@ plugins/datagrout/                     the plugin folder submitted to the direct
   .mcp.json                            remote MCP server entry (type http + url)
   skills/datagrout-mcp/SKILL.md        when to use DataGrout; discover → plan → perform
   commands/datagrout.md                /datagrout:datagrout command
-  assets/logo.png                      listing icon (256×256, same as the Cursor and Zapier listings)
+  assets/logo.png                      listing icon (512×512 PNG)
   README.md                            listing description: install, connect, tools, privacy, support
   CHANGELOG.md                         release notes per version
   LICENSE                              MIT

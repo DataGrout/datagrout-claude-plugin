@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Icon: updated to the new DataGrout logo (512×512).
+
 ## 1.0.0 — initial release
 
 - Added the `datagrout` MCP connector pointing at DataGrout's hosted Streamable HTTP
