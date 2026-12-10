@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Icon: moved to the location the directory expects for listing icons. No change for users.
+
 ## 1.0.1
 
 - Icon: updated to the new DataGrout logo (512×512).

@@ -128,15 +128,11 @@ function checkVersions(manifest, marketplace) {
 }
 
 async function checkIcon(manifest) {
-  if (typeof manifest?.icon !== "string" || !manifest.icon.endsWith(".png")) {
-    addError('plugin.json "icon" must reference a .png file inside the plugin.');
+  if (manifest?.icon !== "./.claude-plugin/icon.png") {
+    addError('plugin.json "icon" must be "./.claude-plugin/icon.png", where the directory expects the listing icon.');
     return;
   }
   const iconPath = path.resolve(pluginDir, manifest.icon);
-  if (!iconPath.startsWith(`${pluginDir}${path.sep}`)) {
-    addError(`plugin.json "icon" (${manifest.icon}) points outside the plugin folder.`);
-    return;
-  }
   const icon = await fs.readFile(iconPath).catch(() => null);
   if (icon === null) {
     addError(`plugin.json "icon" (${manifest.icon}) does not exist.`);

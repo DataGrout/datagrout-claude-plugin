@@ -1,7 +1,7 @@
 {
   "name": "datagrout",
   "displayName": "DataGrout",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Give Claude every tool you connect in DataGrout: discover, plan and run integrations through one OAuth-secured MCP endpoint.",
   "author": {
     "name": "DataGrout",
@@ -12,7 +12,7 @@
   "repository": "https://github.com/DataGrout/datagrout-claude-plugin",
   "license": "MIT",
   "keywords": ["datagrout", "mcp", "integrations", "agents", "workflow"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://library.datagrout.ai/",
   "privacyPolicyUrl": "https://datagrout.ai/legal#privacy",
   "termsOfServiceUrl": "https://datagrout.ai/legal#terms"

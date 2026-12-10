@@ -21,10 +21,10 @@ which the directory shows as the listing's description.
 .claude-plugin/marketplace.json        marketplace "datagrout-plugins", lists plugins/datagrout
 plugins/datagrout/                     the plugin folder submitted to the directory
   .claude-plugin/plugin.json           plugin manifest and directory listing fields
+  .claude-plugin/icon.png              listing icon (512×512 PNG); the directory expects it at this path
   .mcp.json                            remote MCP server entry (type http + url)
   skills/datagrout-mcp/SKILL.md        when to use DataGrout; discover → plan → perform
   commands/datagrout.md                /datagrout:datagrout command
-  assets/logo.png                      listing icon (512×512 PNG)
   README.md                            listing description: install, connect, tools, privacy, support
   CHANGELOG.md                         release notes per version
   LICENSE                              MIT
